@@ -2,14 +2,14 @@
 
 # Harçlık
 
-Ay başı ve ay ortası gelen harçlığı bir sonrakine kadar idare etmek için bütçe uygulaması. iPhone'da
-ana ekrana eklenir, internetsiz çalışır, veriler telefondan çıkmaz.
+Harçlığı bir sonrakine kadar yetirmek için küçük bir bütçe uygulaması. iPhone'da ana ekrana ekliyorsun,
+internetsiz çalışıyor, yazdıkların telefondan çıkmıyor.
 
 **[Uygulamayı aç](https://goktugkodakci.github.io/harclik/)** · iPhone'da Safari ile aç → Paylaş → Ana Ekrana Ekle
 
-*Harçlık is a budgeting app for people who live from one allowance to the next. You set aside what you
-have to spend, and it shows how much is left for fun. It is an offline-first PWA in plain JavaScript
-with no dependencies; the interface is in Turkish.*
+*Harçlık is a small budgeting app for making your allowance last until the next one. You set aside what you
+have to spend and it shows what's left for fun. It works offline, has no dependencies and is written in
+plain JavaScript. The interface is in Turkish.*
 
 | Özet | Geçmiş | Hızlı giriş |
 |---|---|---|
@@ -17,19 +17,19 @@ with no dependencies; the interface is in Turkish.*
 
 ## Neden
 
-Harçlık alınca asıl soru "kaç param var" değil, "yemek ve ulaşımı ayırınca bana ne kalıyor". Uygulama
-gerekli harcamaları baştan ayırır ve ana ekranda tek bir sayı gösterir: keyif için kalan.
+Harçlık yatınca insanın merak ettiği şey yemek ve yol parasını ayırınca geriye ne kaldığı. Uygulama
+gerekli harcamaları baştan ayırıyor ve ana ekranda tek bir sayı gösteriyor: keyif için kalan para.
 
-## Özellikler
+## Neler yapıyor
 
-- **Gerekli bölümler:** Yemek, ulaşım, telefon gibi bölümleri ve tutarlarını kendin yazarsın. Plan bir
-  sonraki döneme kendiliğinden geçer. Bir bölüm planını aşarsa fark keyif parasından düşer.
-- **Hızlı giriş:** + → tutar → bölüm → Kaydet. Ana ekranda bir bölüme dokunmak da o bölüme harcama ekler.
-- **Harçlık günleri:** Ayda 1 ile 4 arası gün, her biri kendi tutarıyla. Günü gelince harçlık kendiliğinden
-  eklenir; geç ya da farklı geldiyse Geçmiş'ten düzeltilir.
-- **Devir:** Artan ya da eksiye düşen para sonraki döneme geçer. Ayarlar'dan kapatılabilir.
-- **Geçmiş:** Dönem dönem gezinme, bölümlere göre dağılım, günlük liste.
-- **Yedek:** Tüm veri tek dosya olarak alınır ve başka telefona yüklenir.
+- Yemek, ulaşım, telefon gibi gerekli bölümleri ve tutarlarını sen yazıyorsun. Plan sonraki döneme
+  kendiliğinden geçiyor. Bir bölümde planı aşarsan fark keyif parasından düşüyor.
+- Harcama girmek kısa sürüyor: +, tutar, bölüm, Kaydet. Ana ekranda bir bölüme dokunarak da girebiliyorsun.
+- Harçlık ayda 1 ile 4 kez gelebilir ve her birinin tutarı ayrı olabilir. Günü gelince kendiliğinden
+  ekleniyor. Geç ya da farklı geldiyse Geçmiş'ten düzeltiyorsun.
+- Artan para sonraki döneme geçiyor, eksiye düştüysen o da geçiyor. İstemezsen Ayarlar'dan kapat.
+- Geçmiş'te eski dönemlere dönüp paranın hangi bölüme gittiğine gün gün bakabiliyorsun.
+- Bütün veriyi tek dosya olarak yedekleyip başka telefona yükleyebiliyorsun.
 
 ## Kurulum
 
