@@ -1,9 +1,7 @@
-# Spec: Harçlık
+# Tasarım: Harçlık
 
-**Created**: 2026-11-16
-**Status**: draft (kullanıcı "direkt başla" dedi; aşağıdaki varsayımlar soru sorulmadan alındı)
-**Author**: goktu
-**Epic**: none
+İlk sürümün tasarımı (16.11.2026). Günlük limit ve sabit kategoriler sonradan yerini
+[keyif parasına](keyif-parasi.md) bıraktı.
 
 ## Problem
 
@@ -137,4 +135,4 @@ Mantık `node --test` ile, arayüz tarayıcıda 375 px genişlikte elle doğrula
 
 - Çalışma zamanı bağımlılığı yok (düz HTML/CSS/JS, ES modülleri).
 - Geliştirme: Node 20 (testler ve yerel sunucu için), `npm install` gerekmez.
-- Telefona kalıcı kurulum için HTTPS üzerinden yayın gerekir (ayrı adım, kullanıcı onayıyla).
+- Telefona kalıcı kurulum için HTTPS üzerinden yayın gerekir (GitHub Pages).

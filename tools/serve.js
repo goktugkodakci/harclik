@@ -20,7 +20,7 @@ const CONTENT_TYPES = {
   '.png': 'image/png'
 };
 
-// Only the app itself is served; planning notes, tests and git data stay private.
+// Only the app itself is served; design notes, tests and git data stay private.
 const PUBLIC_PATH = /^\/(index\.html|sw\.js|manifest\.webmanifest|css\/[\w.-]+|js\/[\w./-]+|icons\/[\w.-]+)$/;
 
 function send(response, status, body, type = 'text/plain; charset=utf-8') {

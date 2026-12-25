@@ -41,7 +41,7 @@ test('uygulama dışındaki dosyalar ve klasörden kaçış denemeleri 404 döne
   const blocked = [
     '/package.json',
     '/tests/budget.test.js',
-    '/.planning/specs/harclik.md',
+    '/docs/tasarim.md',
     '/.git/config',
     '/js/../package.json',
     '/js/%2e%2e/package.json',

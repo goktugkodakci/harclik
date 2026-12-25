@@ -1,10 +1,6 @@
-# Spec: Gerekli bölümler ve keyif parası
+# Tasarım: Gerekli bölümler ve keyif parası
 
-**Created**: 2026-11-18
-**Status**: approved (kullanıcı A seçeneğini seçti; aşağıdaki "Benim kararlarım" bölümü onun yerine verildi)
-**Author**: goktu
-**Epic**: none
-**Değiştirdiği**: `harclik.md` içindeki günlük limit ve sabit 8 kategori
+Sürüm 1.1 (18.11.2026). [İlk tasarımdaki](tasarim.md) günlük limitin ve sabit 8 kategorinin yerine geçer.
 
 ## Problem
 
@@ -16,7 +12,7 @@ Günlük harcama limiti kullanıcının düşünme şekline uymuyor. Kullanıcı
 Ana ekrandaki büyük sayı "Keyif için kalan". Gerekli bölümler ve tutarları kullanıcının kendi yazdığı,
 eklenip silinebilen bir liste. Her bölümde plan ve gerçekleşen harcama yan yana görünür.
 
-## Kullanıcının seçtiği yaklaşım (A: takip)
+## Seçilen yaklaşım (A: takip)
 
 | Yaklaşım | Artı | Eksi |
 |---|---|---|
@@ -34,7 +30,7 @@ Bir dönem için (dönem tanımı değişmedi: bir harçlıktan bir sonrakine):
 - `keyif için kalan = bakiye − Σ max(0, planlanan − harcanan)` (= eldeki − keyif harcaması − Σ max(planlanan, harcanan))
 - Bakiye ve devir eskisi gibi gerçek paradan hesaplanır.
 
-## Benim kararlarım (düzeltilebilir)
+## Kararlar
 
 1. Günlük limit ve tempo çubuğu tamamen kalkar.
 2. Plan her harçlık dönemi içindir. Dönemin planı, başlangıç günü o dönemin başlangıcına eşit ya da daha
@@ -93,7 +89,7 @@ Plan düzenleme: alt sayfa; satır = ad + tutar + sil; "+ Bölüm ekle"; altta c
 
 ## Ek (2026-11-18): esnek harçlık günleri ve görsel yenileme
 
-Kullanıcı isteği: "harçlık ne zaman geliyor kısmını da dinamik yap" ve "gorgeous bir UI". Benim kararlarım:
+Harçlık günleri sabit iki gün olmaktan çıkar, ekranlar yenilenir:
 
 - Ayda 1–4 harçlık günü, her biri kendi tutarıyla; günler farklı olmalı, sıralı kaydedilir. Tek gün = aylık dönem.
 - Plan seçimi: dönem başlangıcına eşit/önceki en son plan; hiçbiri yoksa ilk plan yalnızca o dönemin
